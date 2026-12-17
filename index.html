@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>نسيم — متجر مستلزمات المدرسة</title>
+  <meta name="description" content="واجهة متجر عربية سريعة ومتجاوبة: RTL، سلة مشتريات، تبديل اللغة، بدون أي مكتبات.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="topbar" data-i18n="topbar">🚚 توصيل خلال 7-10 أيام عمل · دفع عند الاستلام</div>
+
+  <header class="header">
+    <div class="wrap header__in">
+      <a class="logo" href="#">نسيم<span>.</span></a>
+      <nav class="nav" aria-label="القائمة">
+        <a href="#categories" data-i18n="nav_cats">الأقسام</a>
+        <a href="#products" data-i18n="nav_products">الأكثر مبيعاً</a>
+        <a href="#bundles" data-i18n="nav_bundles">الحقائب الجاهزة</a>
+        <a href="#faq" data-i18n="nav_faq">الأسئلة</a>
+      </nav>
+      <div class="header__actions">
+        <button class="lang" id="langBtn" type="button">English</button>
+        <button class="cart-btn" id="cartBtn" type="button" aria-label="السلة">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 7h12l-1.2 11.2a2 2 0 0 1-2 1.8H9.2a2 2 0 0 1-2-1.8L6 7Z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg>
+          <span class="cart-count" id="cartCount">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="wrap hero__in">
+        <div class="hero__text">
+          <span class="pill" data-i18n="hero_pill">العودة إلى المدرسة 2026</span>
+          <h1 data-i18n="hero_title">كل ما يحتاجه طفلك للمدرسة، في طلب واحد</h1>
+          <p data-i18n="hero_sub">حقائب جاهزة حسب المرحلة الدراسية، أدوات أصلية بجودة مضمونة، وتوصيل إلى باب البيت.</p>
+          <div class="hero__cta">
+            <a class="btn btn--primary" href="#bundles" data-i18n="hero_cta1">اختاري الحقيبة الجاهزة</a>
+            <a class="btn btn--ghost" href="#products" data-i18n="hero_cta2">تسوّقي بالقطعة</a>
+          </div>
+          <ul class="hero__stats">
+            <li><b>+12,000</b><span data-i18n="stat1">طلب سعيد</span></li>
+            <li><b>4.9★</b><span data-i18n="stat2">تقييم العملاء</span></li>
+            <li><b>14</b><span data-i18n="stat3">يوم للاسترجاع</span></li>
+          </ul>
+        </div>
+        <div class="hero__art" aria-hidden="true">
+          <div class="blob"></div>
+          <div class="bag">
+            <div class="bag__handle"></div>
+            <div class="bag__pocket"></div>
+            <div class="bag__zip"></div>
+          </div>
+          <div class="float f1">✏️</div><div class="float f2">📐</div><div class="float f3">📚</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="categories" class="section">
+      <div class="wrap">
+        <h2 class="h2" data-i18n="cats_title">تسوّقي حسب القسم</h2>
+        <div class="cats" id="cats"></div>
+      </div>
+    </section>
+
+    <section id="products" class="section section--tint">
+      <div class="wrap">
+        <div class="section__head">
+          <h2 class="h2" data-i18n="products_title">الأكثر مبيعاً</h2>
+          <div class="filters" id="filters" role="tablist"></div>
+        </div>
+        <div class="grid" id="grid"></div>
+      </div>
+    </section>
+
+    <section id="bundles" class="section">
+      <div class="wrap">
+        <h2 class="h2" data-i18n="bundles_title">حقائب جاهزة — وفّري حتى 25%</h2>
+        <div class="bundles" id="bundles-list"></div>
+      </div>
+    </section>
+
+    <section class="section section--tint">
+      <div class="wrap features">
+        <div><span>🚚</span><h3 data-i18n="f1">توصيل 7-10 أيام عمل</h3><p data-i18n="f1d">إلى جميع المدن مع رقم تتبّع.</p></div>
+        <div><span>💵</span><h3 data-i18n="f2">الدفع عند الاستلام</h3><p data-i18n="f2d">أو بالبطاقة بأمان تام.</p></div>
+        <div><span>↩️</span><h3 data-i18n="f3">استرجاع خلال 14 يوماً</h3><p data-i18n="f3d">بدون أسئلة معقّدة.</p></div>
+        <div><span>✅</span><h3 data-i18n="f4">منتجات أصلية</h3><p data-i18n="f4d">من موزعين معتمدين فقط.</p></div>
+      </div>
+    </section>
+
+    <section id="faq" class="section">
+      <div class="wrap faq">
+        <h2 class="h2" data-i18n="faq_title">أسئلة شائعة</h2>
+        <details><summary data-i18n="q1">كم يستغرق التوصيل؟</summary><p data-i18n="a1">من 7 إلى 10 أيام عمل حسب المدينة، وتصلك رسالة برقم التتبع.</p></details>
+        <details><summary data-i18n="q2">هل يمكنني تعديل الحقيبة الجاهزة؟</summary><p data-i18n="a2">نعم، يمكنك إزالة أو استبدال أي قطعة قبل إتمام الطلب.</p></details>
+        <details><summary data-i18n="q3">ماذا لو وصلني منتج تالف؟</summary><p data-i18n="a3">نستبدله مجاناً — أرسلي لنا صورة خلال 48 ساعة من الاستلام.</p></details>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer__in">
+      <div><a class="logo" href="#">نسيم<span>.</span></a><p data-i18n="foot">متجر تجريبي — واجهة مصمّمة ومبرمجة بالكامل بدون مكتبات.</p></div>
+      <small>© 2026 · Demo by Serine</small>
+    </div>
+  </footer>
+
+  <aside class="drawer" id="drawer" aria-hidden="true">
+    <div class="drawer__panel" role="dialog" aria-modal="true" aria-labelledby="drawerTitle">
+      <div class="drawer__head">
+        <h2 id="drawerTitle" data-i18n="cart_title">سلة المشتريات</h2>
+        <button class="x" id="closeCart" type="button" aria-label="إغلاق">✕</button>
+      </div>
+      <div class="ship" id="ship"></div>
+      <ul class="lines" id="lines"></ul>
+      <div class="drawer__foot">
+        <div class="total"><span data-i18n="total">المجموع</span><b id="total" class="price">0</b></div>
+        <button class="btn btn--primary btn--block" id="checkout" type="button" data-i18n="checkout">إتمام الطلب</button>
+      </div>
+    </div>
+  </aside>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
